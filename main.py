@@ -1,7 +1,7 @@
 
-# Main application file
+print('Hello, world')
 
-print('Hello, class')
+# Main application file
 
 def greet(name):
     return "Welcome, " + name
